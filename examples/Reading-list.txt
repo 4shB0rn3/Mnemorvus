@@ -1,0 +1,12 @@
+User-supplied bookmarks for optional direct import. Availability varies.
+Paste only the URLs for a single subject into Import research.
+
+Luna Moth
+https://www.ic3.gov/CSA/2026/260526.pdf
+https://blog.checkpoint.com/security/how-luna-moth-runs-data-extortion-like-a-business/
+https://unit42.paloaltonetworks.com/luna-moth-callback-phishing/
+
+WhiteArmor
+https://bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million
+https://www.govinfosecurity.com/maersk-probes-ransomware-claim-tied-to-legacy-system-a-33362
+https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/whitearmor

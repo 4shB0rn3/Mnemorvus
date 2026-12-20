@@ -1,0 +1,205 @@
+[
+  {
+    "source": "SOCRadar",
+    "date": "2026-10-28",
+    "topic": "Operator investigation",
+    "summary": "An exposed workspace associated with one N0n operator contained evidence relating to at least 23 organizations in 14 countries. SOCRadar found weak or stolen credentials in the cases it examined. Its evidence supports human direction with AI assistance. It does not establish that every target suffered a breach.",
+    "priority": 2,
+    "relations": [
+      [
+        "Initial access",
+        "Valid accounts"
+      ],
+      [
+        "Impact",
+        "Data destruction"
+      ],
+      [
+        "Impact",
+        "File encryption"
+      ],
+      [
+        "Recovery impact",
+        "Backup deletion"
+      ]
+    ],
+    "title": "N0n · Operator investigation",
+    "url": "https://socradar.io/blog/n0n-ransomware-ai-assisted-extortion/",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "SOCRadar operator investigation",
+    "iocs": [
+      {
+        "kind": "SHA-1",
+        "value": "dc82e9c22c4a06c6bc03701fce2b55f4f490c651",
+        "date": "2026-10-28",
+        "context": "Executable · nenc.exe · historical SOCRadar indicator"
+      },
+      {
+        "kind": "SHA-256",
+        "value": "d1fd3a8ac4ada74b8ccbcdf5134797acff401b7fb50e16549b337781dfe1a486",
+        "date": "2026-10-28",
+        "context": "Windows locker source file v1 · nenc.cpp · historical SOCRadar indicator"
+      },
+      {
+        "kind": "SHA-256",
+        "value": "340172627cdf40927784956be784bd2b3f5d1584cb79cf31064f387bbe9acb28",
+        "date": "2026-10-28",
+        "context": "Windows locker source file v2 · nenc2.cpp · historical SOCRadar indicator"
+      },
+      {
+        "kind": "SHA-256",
+        "value": "886b3608d05069d314fa6300404de6627f96b13a95c5633f6c91dfc2a545ac87",
+        "date": "2026-10-28",
+        "context": "Linux locker source file · nenc2l.cpp · historical SOCRadar indicator"
+      }
+    ]
+  },
+  {
+    "source": "SOCRadar",
+    "date": "2026-11-12",
+    "topic": "Extortion model",
+    "summary": "SOCRadar describes a data theft operation that uses publication threats alongside encryption or destruction. An October 12 posting named 38 maritime and logistics organizations. The batch alone does not establish a common point of compromise.",
+    "priority": 5,
+    "relations": [
+      [
+        "Claimed sector",
+        "Maritime"
+      ],
+      [
+        "Claimed sector",
+        "Logistics"
+      ]
+    ],
+    "title": "N0n · Extortion model",
+    "url": "https://socradar.io/blog/dark-web-profile-n0n-ransomware/",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "SOCRadar",
+    "iocs": []
+  },
+  {
+    "source": "SOC Prime",
+    "date": "2026-10-29",
+    "topic": "Detection context",
+    "summary": "SOC Prime discusses the SOCRadar investigation and recommends examining endpoint and cloud audit records for unusual deletion activity. This retelling is not independent corroboration of the incidents.",
+    "priority": 8,
+    "relations": [],
+    "title": "N0n · Detection context",
+    "url": "https://socprime.com/active-threats/n0n-ransomware-analysis-inside-an-ai-assisted-extortion-operation/",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "SOCRadar operator investigation",
+    "iocs": []
+  },
+  {
+    "source": "CybelAngel",
+    "date": "2026-12-03",
+    "topic": "Identity and attribution",
+    "summary": "N0n is a financially motivated extortion operation. CybelAngel dates its first tracked public claims to September 18, 2026. The group steals data and may encrypt systems, delete data or disrupt services. The researchers did not establish a country, state sponsor or connection to an older ransomware brand.",
+    "priority": 1,
+    "relations": [
+      [
+        "Motive",
+        "Financial gain"
+      ],
+      [
+        "Activity",
+        "Data theft"
+      ],
+      [
+        "Claimed sector",
+        "Healthcare"
+      ],
+      [
+        "Claimed sector",
+        "Retail"
+      ]
+    ],
+    "title": "N0n · Identity and attribution",
+    "url": "https://cybelangel.com/blog/n0n-threat-actor-profile/",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "CybelAngel",
+    "iocs": []
+  },
+  {
+    "source": "Cyble",
+    "date": "2026-12-03",
+    "topic": "Access patterns",
+    "summary": "Cyble describes valid account use across remote access, cloud services and hosting panels. It also describes AI-assisted development. Neither shared tooling nor an account type is sufficient for attribution.",
+    "priority": 6,
+    "relations": [],
+    "title": "N0n · Access patterns",
+    "url": "https://cyble.com/threat-actor-profiles/n0n-extortion-group/",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "Cyble",
+    "iocs": []
+  },
+  {
+    "source": "Fortra",
+    "date": "2026-10-02",
+    "topic": "Early observations",
+    "summary": "Early coverage documented uncertainty around the ransomware label. Theft and pressure to pay were central to the reported cases, with claims about backup destruction requiring confirmation.",
+    "priority": 9,
+    "relations": [],
+    "title": "N0n · Early observations",
+    "url": "https://www.fortra.com/blog/n0n-ransomware-what-you-need-know",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "Fortra",
+    "iocs": []
+  },
+  {
+    "source": "Bitdefender",
+    "date": "2026-11-10",
+    "topic": "Counting limitations",
+    "summary": "Bitdefender flagged possible inflation in October leak-site reporting. Its analysis illustrates why anonymous listings, updates to earlier posts and confirmed incidents should be counted separately.",
+    "priority": 4,
+    "relations": [],
+    "title": "N0n · Counting limitations",
+    "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-november-2026",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "Bitdefender",
+    "iocs": []
+  },
+  {
+    "source": "Comparitech",
+    "date": "2026-12-02",
+    "topic": "November claims",
+    "summary": "Comparitech counted 124 named claims in November 2026. It excluded anonymous posts to reduce double counting when names were later disclosed. This monthly figure cannot be added to local tracker records or interpreted as confirmed breaches.",
+    "priority": 3,
+    "relations": [],
+    "title": "N0n · November claims",
+    "url": "https://www.comparitech.com/news/ransomware-roundup-november-2026/",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "Comparitech",
+    "iocs": []
+  },
+  {
+    "source": "The Register",
+    "date": "2026-10-30",
+    "topic": "Secondary coverage",
+    "summary": "The Register reported on the same exposed workspace analyzed by SOCRadar. It discussed the use of paid AI services and the difference between attempts and successful compromises.",
+    "priority": 7,
+    "relations": [],
+    "title": "N0n · Secondary coverage",
+    "url": "https://www.theregister.com/a/5306754",
+    "category": "Research",
+    "subject": "N0n",
+    "bundled": true,
+    "origin": "SOCRadar operator investigation",
+    "iocs": []
+  }
+]

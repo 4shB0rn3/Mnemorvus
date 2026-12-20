@@ -1,0 +1,13 @@
+version: '3.3'
+services:
+  research:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - research_data:/app/data
+    restart: "no"
+volumes:
+  research_data:

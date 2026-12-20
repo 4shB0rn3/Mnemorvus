@@ -1,0 +1,42 @@
+Mnemorvus 2.6.1  |  Graphite  |  Windows 11
+
+Upgrade from any 2.x release
+
+1. Stop the old server with Ctrl+C. Keep the original folder intact.
+2. Extract this entire ZIP to a new folder, e.g. Mnemorvus_2.5.
+   Both the Python backend and the interface have changed.
+3. Copy your existing .env and the whole data folder from the stopped
+   version beside server.py in the new folder. For a custom MNEMORVUS_HOME
+   point it to a separate copy of the archive. Leave the old .venv behind.
+   The first start indexes name links in older public reports.
+4. Double-click Start-Windows.cmd. The launcher uses Python 3 and creates
+   a virtual environment. First launch needs internet for dependencies.
+5. Open http://127.0.0.1:8501 and press Ctrl+F5. Look for v2.6.1 at bottom left.
+6. Open History before starting another online investigation. Reconstructed
+   entries come from the last available v2.3 results and current evidence.
+   Keep the old data folder if any history is missing.
+7. Check Sources > Optional connections. A configured key still needs a
+   successful request to confirm access. Select Collect latest once to
+   refresh the catalog, feeds and trackers. Run it manually when needed.
+8. Search a public actor with Standard, then open Discovery. Review
+   query counts, provider results, rejected pages and evidence gaps.
+   Use Include Kimi only if you want to send public excerpts for analysis.
+   Local only looks in the archive without contacting outside providers.
+9. Select History > Reopen for the saved investigation. Select JSON to
+   download the complete record. View report supports HTML and printing.
+   Keep the terminal running until collection finishes. Leaving the browser
+   page is safe once the server accepts the search.
+
+Fresh installation
+
+Skip step 3. Copy .env.example to .env beside server.py if enabling APIs.
+BRAVE_SEARCH_API_KEY enables public web discovery. AI_PROVIDER=kimi,
+KIMI_API_KEY and KIMI_MODEL enable paid analysis. Use the exact model ID
+available on your account. Keep .env out of screenshots and shared ZIPs.
+No extra providers or GPU are required.
+
+Rollback
+
+Stop 2.5 before opening the old folder. New evidence remains in the new
+copy. Avoid running two servers on the same port or database.
+For Ubuntu, Docker, source specifics and limitations see README.md.

@@ -1,0 +1,35 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# Local data: database, snapshots, exports, private PDFs
+data/
+investigations/
+exports/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.kql
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large media - link the demo video instead of committing it
+*.mp4
+*.mov
+*.mkv
